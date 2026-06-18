@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Allatipalli Anitha - Resume</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    body {
+      font-family: 'Times New Roman', Times, serif;
+      font-size: 12px;
+      color: #000;
+      background: #fff;
+      padding: 36px 48px;
+      max-width: 800px;
+      margin: 0 auto;
+    }
+
+    /* Header */
+    .header {
+      text-align: center;
+      margin-bottom: 10px;
+    }
+
+    .header h1 {
+      font-size: 28px;
+      font-variant: small-caps;
+      letter-spacing: 2px;
+      font-weight: 700;
+      margin-bottom: 6px;
+    }
+
+    .contact-row {
+      display: flex;
+      justify-content: center;
+      gap: 18px;
+      flex-wrap: wrap;
+      font-size: 11.5px;
+    }
+
+    .contact-row a {
+      color: #000;
+      text-decoration: none;
+    }
+
+    .contact-row span {
+      display: flex;
+      align-items: center;
+      gap: 4px;
+    }
+
+    /* Section */
+    .section {
+      margin-top: 10px;
+    }
+
+    .section-title {
+      font-size: 13px;
+      font-weight: 700;
+      text-transform: uppercase;
+      border-bottom: 1.5px solid #000;
+      padding-bottom: 2px;
+      margin-bottom: 6px;
+      letter-spacing: 0.5px;
+    }
+
+    /* Career Objective */
+    .objective p {
+      line-height: 1.6;
+      text-align: justify;
+    }
+
+    /* Education */
+    .edu-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      margin-bottom: 2px;
+    }
+
+    .edu-row .edu-left strong {
+      font-size: 12px;
+    }
+
+    .edu-row .edu-left em {
+      font-style: italic;
+      display: block;
+      font-size: 11.5px;
+    }
+
+    .edu-row .edu-right {
+      text-align: right;
+      font-size: 11.5px;
+      white-space: nowrap;
+    }
+
+    .edu-row .edu-right span {
+      display: block;
+      font-style: italic;
+    }
+
+    /* Skills */
+    .skills-block p {
+      margin-bottom: 3px;
+      line-height: 1.5;
+    }
+
+    /* Internship */
+    .exp-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      margin-bottom: 2px;
+    }
+
+    .exp-header .exp-left strong {
+      font-size: 12px;
+    }
+
+    .exp-header .exp-right {
+      text-align: right;
+      font-size: 11.5px;
+      font-style: italic;
+    }
+
+    .exp-location {
+      font-style: italic;
+      font-size: 11.5px;
+      text-align: right;
+      margin-top: -14px;
+      margin-bottom: 4px;
+    }
+
+    ul.bullets {
+      padding-left: 18px;
+      margin-top: 2px;
+    }
+
+    ul.bullets li {
+      margin-bottom: 3px;
+      line-height: 1.55;
+      text-align: justify;
+    }
+
+    /* Project */
+    .proj-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      margin-bottom: 2px;
+    }
+
+    .proj-header strong {
+      font-size: 12px;
+    }
+
+    .proj-header span {
+      font-size: 11.5px;
+      font-style: italic;
+    }
+
+    /* Certifications */
+    .cert-block p {
+      margin-bottom: 4px;
+      line-height: 1.55;
+      text-align: justify;
+    }
+
+    .cert-block p strong {
+      font-size: 12px;
+    }
+
+    /* Print */
+    @media print {
+      body { padding: 20px 36px; }
+      .no-print { display: none; }
+    }
+
+    /* Download button (visible only on screen) */
+    .download-bar {
+      text-align: center;
+      margin-bottom: 24px;
+    }
+
+    .download-bar button {
+      padding: 8px 22px;
+      background: #333;
+      color: #fff;
+      border: none;
+      border-radius: 4px;
+      font-size: 13px;
+      cursor: pointer;
+    }
+
+    .download-bar button:hover {
+      background: #555;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Print/Download bar -->
+  <div class="download-bar no-print">
+    <button onclick="window.print()">⬇ Save as PDF (Print → Save as PDF)</button>
+  </div>
+
+  <!-- Header -->
+  <div class="header">
+    <h1>Allatipalli Anitha</h1>
+    <div class="contact-row">
+      <span>📞 9502821300</span>
+      <span>✉ <a href="mailto:allatipallianitha@gmail.com">allatipallianitha@gmail.com</a></span>
+      <span>🔗 <a href="https://www.linkedin.com/in/anitha-allatipalli-00853437b" target="_blank">LinkedIn</a></span>
+      <span>🐙 <a href="https://github.com/allatipallianitha-star" target="_blank">GitHub</a></span>
+    </div>
+  </div>
+
+  <!-- Career Objective -->
+  <div class="section objective">
+    <div class="section-title">Career Objective</div>
+    <p>
+      Motivated Computer Science and Engineering student with a strong foundation in programming and web development, seeking
+      opportunities to apply programming, problem-solving, and analytical skills in a challenging environment while gaining
+      hands-on industry experience and contributing to innovative projects.
+    </p>
+  </div>
+
+  <!-- Education -->
+  <div class="section">
+    <div class="section-title">Education</div>
+
+    <div class="edu-row">
+      <div class="edu-left">
+        <strong>Sir C.R.Reddy College of Engineering</strong>
+        <em>B.Tech in Computer Science And Engineering</em>
+      </div>
+      <div class="edu-right">
+        August 2023 – April 2027
+        <span>GPA: 8.02</span>
+      </div>
+    </div>
+
+    <div class="edu-row" style="margin-top:6px;">
+      <div class="edu-left">
+        <strong>Sri Chaitanya Junior College</strong>
+        <em>Intermediate in MPC</em>
+      </div>
+      <div class="edu-right">
+        June 2021 – March 2023
+        <span>Percentage: 86.20</span>
+      </div>
+    </div>
+
+    <div class="edu-row" style="margin-top:6px;">
+      <div class="edu-left">
+        <strong>AP Model School, Kanigiri</strong>
+        <em>Board of Secondary Education</em>
+      </div>
+      <div class="edu-right">
+        June 2020 – April 2021
+        <span>Percentage: 88</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Skills -->
+  <div class="section">
+    <div class="section-title">Skills</div>
+    <div class="skills-block">
+      <p><strong>Languages/Database:</strong> Python, JavaScript, SQL, MongoDB.</p>
+      <p><strong>Web Technologies:</strong> HTML, CSS, Bootstrap, Responsive Design.</p>
+      <p><strong>Tools and Design:</strong> Git, VS Code.</p>
+    </div>
+  </div>
+
+  <!-- Internships -->
+  <div class="section">
+    <div class="section-title">Internships</div>
+    <div class="exp-header">
+      <div class="exp-left"><strong>Genz Educate Wings</strong></div>
+      <div class="exp-right">May 2025 – July 2025</div>
+    </div>
+    <div class="exp-location">Bengaluru, India</div>
+    <ul class="bullets">
+      <li>Developed and optimized responsive web pages using HTML, CSS, and JavaScript, improving user experience and cross-browser compatibility.</li>
+      <li>Collaborated with the development team to integrate APIs and implement dynamic features, enhancing application functionality and performance.</li>
+    </ul>
+  </div>
+
+  <!-- Project -->
+  <div class="section">
+    <div class="section-title">Project</div>
+    <div class="proj-header">
+      <strong>Real Estate Listing Platform (HomeSpace)</strong>
+      <span>July 2026</span>
+    </div>
+    <ul class="bullets">
+      <li>The Real Estate Listing Platform is a full-stack web application designed to connect property buyers, sellers, and real estate agents in a single digital marketplace.</li>
+      <li>The platform allows users to browse, search, and filter property listings with detailed information such as price, location, property type, images, and amenities.</li>
+      <li>Tools used: HTML, CSS, and JavaScript.</li>
+    </ul>
+  </div>
+
+  <!-- Certifications -->
+  <div class="section">
+    <div class="section-title">Certifications</div>
+    <div class="cert-block">
+      <p><strong>Cloud Computing by AWS:</strong> Certificate of Participation issued by APSSDC, Government of Andhra Pradesh, focusing on foundational cloud concepts and AWS.</p>
+      <p><strong>Real Estate Listing Platform:</strong> Completed internship training in Web Development. Developed responsive web pages using HTML, CSS3, JavaScript, and Bootstrap.</p>
+      <p><strong>Hackathon:</strong> Participated in a Web Development Hackathon at KBN College, Vijayawada, developing a responsive web solution and strengthening skills in frontend development and teamwork.</p>
+      <p><strong>Deloitte Virtual Internship – Data Analytics:</strong> Completed a Data Analytics Job Simulation by Deloitte, gaining hands-on experience in data analysis and forensic technology.</p>
+    </div>
+  </div>
+
+</body>
+</html>
